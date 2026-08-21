@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Gabriel Barcelona",
+  "description": "Authentic Seafood, Tapas & Paellas at Placeta del Pi in the heart of Barcelona's Gothic Quarter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
